@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skeletal Ape Society</title>
+<meta name="description" content="9,999 fully on-chain pixel apes on Robinhood Chain. Three evolutions, monthly holder rewards, minting on OpenSea.">
+<meta name="theme-color" content="#0f2f2a">
+<meta property="og:title" content="Skeletal Ape Society">
+<meta property="og:description" content="9,999 fully on-chain pixel apes on Robinhood Chain. Three evolutions, monthly holder rewards, minting on OpenSea.">
+<meta property="og:image" content="logo-square-512.svg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.svg" sizes="32x32" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="home">
+<div id="site-header"></div>
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">9,999 apes · Fully on-chain · Robinhood Chain</span>
+      <h1>Skeletal Ape Society</h1>
+      <p class="lead">Pixel apes that live entirely on the blockchain. They evolve three times, and holders share in monthly rewards. For the community, for the society.</p>
+      <div class="cta"><a class="btn btn-primary" data-mint="Mint opens soon">Mint on OpenSea</a><a class="btn btn-light" href="collection.html">View collection</a></div>
+      <div style="margin-top:36px;max-width:440px"><span class="small" style="color:var(--cream-2)">Mint opens <b style="color:var(--cream)" data-mint-date></b></span><div class="count" id="hero-count"></div></div>
+    </div>
+    <div class="hero-art"><img src="hero-1.svg" alt="Skeletal Ape"><img src="hero-2.svg" alt="Skeletal Ape"><img src="hero-3.svg" alt="Skeletal Ape"></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="grid-3">
+      <div class="card"><div class="icon-badge" data-icon="cube"></div><h3>Fully on-chain</h3><p>Every image and every trait is stored on Robinhood Chain. No external servers.</p></div>
+      <div class="card"><div class="icon-badge" data-icon="layers"></div><h3>Three evolutions</h3><p>Baby Ape, Teen Ape, Skeletal Ape. Each evolution is revealed by the team.</p></div>
+      <div class="card"><div class="icon-badge" data-icon="trophy"></div><h3>Holder rewards</h3><p>A monthly Skull Draw and the Bone Vault share rewards with the community.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Evolution</span><h2>Three evolutions</h2><p>Evolution 1 arrives with the reveal. Each next evolution is revealed by the team, and after that updates follow the community.</p></div><a class="btn btn-ghost" href="roadmap.html">See the roadmap</a></div>
+    <div class="grid-3" id="evo">
+      <div class="card evo-card" data-stage="0"><img src="baby.svg" alt="Baby Ape"><span class="step">Evolution 1 · At the reveal</span><h3>Baby Ape</h3><p class="date" data-date></p></div>
+      <div class="card evo-card" data-stage="1"><img src="teen.svg" alt="Teen Ape"><span class="step">Evolution 2</span><h3>Teen Ape</h3><p class="date" data-date></p></div>
+      <div class="card evo-card" data-stage="2"><img src="skeletal.svg" alt="Skeletal Ape"><span class="step">Evolution 3</span><h3>Skeletal Ape</h3><p class="date" data-date></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow">Rewards</span><h2>Built to reward holders</h2><p>Both programs start once the collection sells out.</p></div></div>
+    <div class="grid-2">
+      <div class="card card-tint"><div class="icon-badge" data-icon="trophy"></div><h3>Skull Draw</h3><p>Winner of the Month. One holder is picked every month.</p>
+        <ul class="ticks"><li>Open to Skeletal Ape holders and holders of selected collections</li><li>Funded from 30% of the mint funds</li></ul>
+        <div class="actions"><a class="btn btn-dark btn-sm" href="draw.html">Skull Draw</a></div></div>
+      <div class="card card-tint"><div class="icon-badge" data-icon="vault"></div><h3>Bone Vault</h3><p>Creator earnings, shared with Skeletal Ape holders every month.</p>
+        <ul class="ticks"><li>For Skeletal Ape Society holders</li><li>Up to 0.01 ETH per winner</li></ul>
+        <div class="actions"><a class="btn btn-dark btn-sm" href="vault.html">Bone Vault</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap center">
+    <span class="eyebrow">Join the Society</span><h2>Minting happens on OpenSea</h2>
+    <p class="lead" style="margin:14px auto 28px">The official mint link is published here at launch. Only use links from this website.</p>
+    <div class="cta" style="justify-content:center"><a class="btn btn-dark" data-mint="Mint link coming soon">Mint on OpenSea</a><a class="btn btn-ghost" href="mint.html">Mint details</a></div>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="config.js"></script>
+<script src="deployment.js"></script>
+<script src="app.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
